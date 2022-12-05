@@ -1,4 +1,4 @@
-package piscine
+package main
 
 func IterativeFactorial(nb int) int {
 	if nb < 0 || nb > 32767 {
@@ -6,7 +6,7 @@ func IterativeFactorial(nb int) int {
 	} else if nb == 0 {
 		return 1
 	}
-	for i := nb - 1; i >= 1; i++ {
+	for i := nb - 1; i >= 1; i-- {
 		nb *= i
 	}
 	return nb
