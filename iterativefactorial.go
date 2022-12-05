@@ -1,10 +1,13 @@
 package main
 
-func itirativeCalculation(index int) int {
-	result := 0
-
-	for i := 0; i < index+1; i++ {
-		result = result + i
+func IterativeFactorial(nb int) int {
+	if nb < 0 || nb > 32767 {
+		return 0
+	} else if nb == 0 {
+		return 1
 	}
-	return result
+	for i := nb - 1; i >= 1; i++ {
+		nb *= i
+	}
+	return nb
 }
