@@ -1,0 +1,17 @@
+package piscine
+
+func IsPrime(nb int) bool {
+	if nb <= 0 {
+		return false
+	}
+	if nb == 1 {
+		return false
+	}
+	for i := 2; i < nb; i++ {
+		a := nb % i
+		if a == 0 {
+			return false
+		}
+	}
+	return true
+}
