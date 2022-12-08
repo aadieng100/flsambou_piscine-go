@@ -1,4 +1,4 @@
-package piscine
+package main
 
 import (
 	"os"
@@ -9,7 +9,9 @@ import (
 func main() {
 	arg := os.Args
 	for _, w := range arg[0] {
-		z01.PrintRune(w)
+		if w != '.' && w != '/' {
+			z01.PrintRune(w)
+		}
 	}
 	z01.PrintRune('\n')
 }
