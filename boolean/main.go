@@ -22,16 +22,11 @@ func isEven(nbr int) bool {
 }
 
 func main() {
-	Even := " I have an enen number of arguments"
-	Odd := "I have an odd number of arguments"
-
-	lengthOfArg := 0
-	for range os.Args[1:] {
-		lengthOfArg++
-	}
-	if isEven(lengthOfArg) {
-		printStr(Even)
+	EvenMsg := " I have an enen number of arguments"
+	OddMsg := "I have an odd number of arguments"
+	if isEven(len(os.Args) - 1) {
+		printStr(OddMsg)
 	} else {
-		printStr(Odd)
+		printStr(EvenMsg)
 	}
 }
