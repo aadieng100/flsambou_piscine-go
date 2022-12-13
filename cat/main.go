@@ -16,7 +16,7 @@ func main() {
 			z01.PrintRune(rune(line))
 		}
 	} else {
-		for i := 0; i < len(arguments); i++ {
+		for i := 1; i < len(arguments); i++ {
 			file, err := ioutil.ReadFile(os.Args[i])
 			if err != nil {
 				msg := "ERROR: " + err.Error()
