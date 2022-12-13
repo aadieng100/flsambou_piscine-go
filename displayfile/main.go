@@ -14,6 +14,6 @@ func main() {
 	} else {
 		file, _ := ioutil.ReadFile(os.Args[1])
 		filecontent := string(file)
-		fmt.Println(filecontent)
+		fmt.Printf(filecontent)
 	}
 }
