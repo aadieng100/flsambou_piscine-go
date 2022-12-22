@@ -1,12 +1,15 @@
 package piscine
 
 func BasicAtoi2(s string) int {
+	runes := []rune(s)
 	nb := 0
-	f := 1
-	for i := len(s) - 1; i >= 0; i-- {
-		nb = nb + (int(rune(s[i]))-48)*f
-		f = f * 10
-
+	for i := 0; i < len(s); i++ {
+		if runes[i] < '0' || runes[i] > '9' {
+			return 0
+		} else {
+			nb *= 10
+			nb += int(runes[i]) - '0'
+		}
 	}
 	return nb
 }
